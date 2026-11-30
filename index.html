@@ -28,6 +28,7 @@
   <tr><td>Lokasi tepat (GPS)</td><td>Hanya saat layar Catat Kegiatan dibuka; tidak pernah di latar belakang</td><td>Bukti kunjungan ke sekolah</td></tr>
   <tr><td>Foto kunjungan</td><td>Hanya jika sales memotret lewat tombol Ambil foto</td><td>Bukti kunjungan</td></tr>
   <tr><td>Nama dan nomor HP PIC sekolah</td><td>Saat sales mengisi kontak sekolah</td><td>Telepon dan WhatsApp ke sekolah dari aplikasi</td></tr>
+  <tr><td>Penanda notifikasi HP (token Firebase)</td><td>Hanya akun Manajer, saat masuk dan mengizinkan notifikasi; dihapus saat keluar dari aplikasi</td><td>Mengirim notifikasi saat ada sekolah yang daftar SNAPP</td></tr>
 </table>
 <p>Aplikasi tidak membaca kontak, galeri, mikrofon atau file lain di HP, dan tidak memakai iklan maupun pelacak pihak ketiga.</p>
 
@@ -35,6 +36,7 @@
 <ul>
   <li>Data disimpan di Google Sheets dan Google Drive yang dikelola untuk CV Sadya Kersa, dan dikirim lewat koneksi terenkripsi (HTTPS).</li>
   <li>Data hanya dilihat oleh sales yang bersangkutan dan pengelola CV Sadya Kersa. Data tidak dijual dan tidak dibagikan ke pihak lain.</li>
+  <li>Notifikasi pendaftar SNAPP dikirim lewat Firebase Cloud Messaging (Google). Isinya hanya nama sekolah, wilayah dan nama marketing, tanpa nomor HP atau PIN.</li>
   <li>Di HP, aplikasi hanya menyimpan sesi masuk dan catatan yang belum terkirim saat tidak ada sinyal. Data ini tidak ikut cadangan otomatis ke cloud.</li>
 </ul>
 
