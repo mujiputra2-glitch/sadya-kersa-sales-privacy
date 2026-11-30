@@ -33,6 +33,7 @@
   <tr><td>Rekening sekolah (nama bank, nomor rekening, atas nama)</td><td>Hanya jika sekolah atau admin mengisinya</td><td>Pembayaran cash back dari CV Sadya Kersa ke sekolah</td></tr>
   <tr><td>Konfirmasi penerimaan barang (nama penerima, catatan) dan pemeriksaan invoice (sesuai atau tidak sesuai, catatan)</td><td>Saat sekolah menekan tombol konfirmasi atau verifikasi</td><td>Catatan serah terima barang dan penyelesaian invoice</td></tr>
   <tr><td>File order yang dikirim sekolah (Excel, CSV, PDF atau foto)</td><td>Saat sekolah memilih file di tab File</td><td>Memproses order sekolah</td></tr>
+  <tr><td>Penanda notifikasi HP (token Firebase)</td><td>Saat masuk dan mengizinkan notifikasi; dihapus saat keluar dari aplikasi</td><td>Mengirim notifikasi ke sekolah: akun aktif, order disetujui, barang dikirim, tanggapan admin</td></tr>
 </table>
 <p>Invoice, surat jalan dan foto bukti kirim yang tampil di aplikasi dibuat oleh CV Sadya Kersa. Aplikasi hanya membuka file yang Anda pilih sendiri untuk dikirim di tab File. Aplikasi tidak meminta izin kamera, lokasi, kontak atau mikrofon, dan tidak memakai iklan maupun pelacak pihak ketiga.</p>
 
@@ -41,6 +42,7 @@
   <li>Data disimpan di Google Sheets dan Google Drive yang dikelola untuk CV Sadya Kersa, dan dikirim lewat koneksi terenkripsi (HTTPS).</li>
   <li>Data sebuah sekolah hanya terlihat oleh sekolah itu dan pengelola CV Sadya Kersa. Nomor rekening sekolah hanya terlihat oleh sekolah itu dan admin CV Sadya Kersa.</li>
   <li>Data tidak dijual dan tidak dibagikan ke pihak lain.</li>
+  <li>Notifikasi dikirim lewat Firebase Cloud Messaging (Google). Isinya hanya nomor invoice atau surat jalan dan nama sekolah, tanpa nominal, rekening, nomor HP atau PIN. Notifikasi bisa dimatikan di pengaturan HP.</li>
   <li>Di HP, aplikasi hanya menyimpan sesi masuk dan salinan data terakhir agar cepat dibuka. Data ini tidak ikut cadangan otomatis ke cloud.</li>
 </ul>
 
