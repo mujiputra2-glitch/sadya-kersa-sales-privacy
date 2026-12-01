@@ -26,6 +26,7 @@
   <tr><td>Nama, nomor HP dan PIN akun sales</td><td>Dibuat oleh pengelola CV Sadya Kersa</td><td>Masuk ke aplikasi dan menampilkan sekolah milik sales tersebut</td></tr>
   <tr><td>Catatan kegiatan (sekolah, jenis, hasil, catatan, tanggal tindak lanjut)</td><td>Saat sales menekan Simpan</td><td>Riwayat kegiatan dan laporan tim untuk pengelola</td></tr>
   <tr><td>Lokasi tepat (GPS)</td><td>Hanya saat layar Catat Kegiatan dibuka; tidak pernah di latar belakang</td><td>Bukti kunjungan ke sekolah</td></tr>
+  <tr><td>Lokasi tepat (GPS) di peta sekolah</td><td>Hanya saat tombol Lokasi saya di peta ditekan</td><td>Menampilkan posisi Anda di peta. Tidak disimpan dan tidak dikirim ke server kami</td></tr>
   <tr><td>Foto kunjungan</td><td>Hanya jika sales memotret lewat tombol Ambil foto</td><td>Bukti kunjungan</td></tr>
   <tr><td>Nama dan nomor HP PIC sekolah</td><td>Saat sales mengisi kontak sekolah</td><td>Telepon dan WhatsApp ke sekolah dari aplikasi</td></tr>
   <tr><td>Penanda notifikasi HP (token Firebase)</td><td>Saat masuk dan mengizinkan notifikasi; dihapus saat keluar dari aplikasi</td><td>Mengirim notifikasi pekerjaan ke akun itu (pendaftar SNAPP, order, kiriman, laporan sekolah, invoice lunas)</td></tr>
@@ -37,6 +38,7 @@
   <li>Data disimpan di Google Sheets dan Google Drive yang dikelola untuk CV Sadya Kersa, dan dikirim lewat koneksi terenkripsi (HTTPS).</li>
   <li>Data hanya dilihat oleh sales yang bersangkutan dan pengelola CV Sadya Kersa. Data tidak dijual dan tidak dibagikan ke pihak lain.</li>
   <li>Notifikasi dikirim lewat Firebase Cloud Messaging (Google). Isinya hanya nama sekolah, nama sales, nomor invoice atau surat jalan, tanpa nominal, rekening, nomor HP atau PIN. Notifikasi bisa dimatikan di pengaturan HP.</li>
+  <li>Gambar peta di menu Sekolah berasal dari OpenStreetMap. Saat peta dibuka, HP mengunduh gambar peta langsung dari server OpenStreetMap, jadi server itu melihat alamat IP HP dan area peta yang sedang dibuka. Nama sekolah, akun dan lokasi Anda tidak dikirim ke sana. Tombol Rute membuka Google Maps dengan lokasi sekolah.</li>
   <li>Di HP, aplikasi hanya menyimpan sesi masuk dan catatan yang belum terkirim saat tidak ada sinyal. Data ini tidak ikut cadangan otomatis ke cloud.</li>
 </ul>
 
